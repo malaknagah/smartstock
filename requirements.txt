@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+pyarrow
+plotly
+xgboost==3.4.1
