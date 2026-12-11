@@ -2,7 +2,7 @@
 
 SmartStock forecasts daily demand for each product in each branch and turns those forecasts into ordering decisions (safety stock, reorder point and order quantity). It is deployed as a Streamlit web application.
 
-**Live app:** https://smartstock-puceb8y58x8sqpw88clmkp.streamlit.app/
+**Live app:** https://[smartstock-puceb8y58x8sqpw88clmkp.streamlit.app](http://smartstock-fehu.streamlit.app/)/
 
 ## Key results (test period: 25 April to 22 May 2016)
 
